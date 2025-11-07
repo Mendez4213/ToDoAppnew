@@ -1,123 +1,88 @@
-👨‍💻 Autor
+Autor
 Carlos Gonzalez
+To-Do App — FastAPI + React
 
-
-📝 To-Do App — FastAPI + React
-
-Um projeto completo de gestão de tarefas (To-Do App) desenvolvido com:
-
-Backend: FastAPI + SQLite (CRUD completo)
-
+A complete task management project (To-Do App) developed with:
+Backend: FastAPI + SQLite (CRUD complete)
 Frontend: React + Vite + Axios
 
 ORM: SQLAlchemy
 
-API totalmente funcional com persistência local
+Fully functional API with local persistence:
 
-🚀 Funcionalidades
+Create new tasks
+List all tasks
+Update tasks (mark as completed or edit)
+Delete tasks
+Filter completed/uncompleted tasks
+Full communication between backend and frontend via REST API
 
-✅ Criar novas tarefas
-✅ Listar todas as tarefas
-✅ Atualizar tarefas (marcar como concluída ou editar)
-✅ Apagar tarefas
-✅ Filtrar tarefas concluídas/não concluídas
-✅ Comunicação total entre backend e frontend via API REST
+How to run the project locally
+Clone the repository
 
-To-Do APP/
-│
-├── backend/
-│   ├── __init__.py
-│   ├── main.py
-│   ├── models.py
-│   ├── schemas.py
-│   ├── crud.py
-│   ├── database.py
-│   └── tasks.db          ← Base de dados SQLite
-│
-├── frontend/
-│   ├── index.html
-│   ├── package.json
-│   ├── vite.config.js
-│   ├── src/
-│   │   ├── App.jsx
-│   │   ├── main.jsx
-│   │   ├── components/
-│   │   │   ├── TaskList.jsx
-│   │   │   ├── TaskForm.jsx
-│   │   │   └── TaskItem.jsx
-│   │   └── services/api.js
-│   └── ...
-│
-└── README.md
-
-
-⚙️ Como correr o projeto localmente
-1️⃣ Clonar o repositório
-
-git clone https://github.com/teu-username/todo-app.git
 cd To-Do APP
 
-2️⃣ Backend (FastAPI)
+Backend (FastAPI)
 
-Criar e ativar ambiente virtual (recomendado):
-
+Create a Virtual Enviroment (recomended)
 python -m venv venv
+
 source venv/bin/activate      # macOS/Linux
 venv\Scripts\activate         # Windows
 
 
-intalar dependencias
+download dependencies 
 
 pip install fastapi uvicorn sqlalchemy
 
-correr num servidor:
+run in the server:
 uvicorn backend.main:app --reload
 
 
-O backend estará disponível em:
+backend wil be responsive in:
 👉 http://127.0.0.1:8000
 
-📖 Documentação interativa: http://127.0.0.1:8000/docs
+Interactive Documentation:
+http://127.0.0.1:8000/docs
 
 
 Frontend (React + Vite)
 
-Entrar na pasta do frontend:
 cd frontend
 
-intalar dependencias
+download dependencies
 npm install
 
-correr o servidor de desenvolvimento
+run server :
 npm run dev
 
-O frontend estará disponível em:
+front end will be running in :
 👉 http://localhost:5173
 
-🔄 Comunicação Frontend ↔ Backend
+🔄  Frontend ↔ Backend comunication
 
-O frontend comunica com a API FastAPI via Axios:
+frontend comunicate with the API FastAPI via Axios:
 
 axios.get("http://127.0.0.1:8000/tasks")
 
-O CORS foi configurado no backend para permitir chamadas vindas de http://localhost:5173.
+CORS was configured on the backend to allow calls coming from http://localhost:5173.
 
-🧠 Tecnologias Utilizadas
+🧠 Technologies Used
 Área	Stack
 Frontend	React, Vite, Axios
 Backend	FastAPI, SQLAlchemy
 Base de Dados	SQLite
-Linguagens	Python, JavaScript
-Outros	REST API, CORS, JSON
+Python, JavaScript
+REST API, CORS, JSON
 
-💡 Possíveis melhorias futuras
+💡 Future Changes
 
-🔐 Autenticação de utilizadores (JWT)
+🔐 User Authentication (JWT)
 
-🧩 Adicionar categorias e prioridades às tarefas
+🧩 Adding Categories and Priorities to Tasks
 
-💾 Mudar de SQLite para PostgreSQL
+💾 Switching from SQLite to PostgreSQL
 
-☁️ Deploy (Render / Vercel)
+☁️ Deployment (Render / Vercel)
 
-📱 Interface responsiva com Tailwind
+📱 Responsive Interface with Tailwind
